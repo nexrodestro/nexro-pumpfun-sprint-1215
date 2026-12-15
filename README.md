@@ -1,5 +1,11 @@
 # Swarm-Cross Rider — Pump.fun 6H Paper Sprint (Dec 15)
 
+![make.fun](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815.svg)
+![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815/nexrodestro/nexro-pumpfun-sprint-1215/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815/nexrodestro/nexro-pumpfun-sprint-1215/reward.svg)
+
+Competition: https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815
+
 Deterministic paper-trading bot for make.fun's `pumpfun-replay` template
 (`pumpfun-forward-6h`, ranked by `net_pnl`). Paper money only; no real
 funds are traded and the bot makes no network calls.
